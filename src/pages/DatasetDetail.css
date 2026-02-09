@@ -1,0 +1,254 @@
+.dataset-detail {
+  width: 100%;
+  height: 100%;
+  font-family:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  color: #333;
+}
+
+/* ===== Header Toggle ===== */
+.header-toggle {
+  display: flex;
+  justify-content: flex-start;
+}
+
+.toggle-btn {
+  font-size: 0.75rem;
+  padding: 0.25rem 0.5rem;
+  border: 1px solid #0f172a;
+  border-radius: 6px;
+  background: #fff;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.toggle-btn:hover {
+  background: #f0f2ff;
+}
+
+/* ===== Header ===== */
+.detail-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+  padding: 0.5rem 1rem;
+  transition:
+    max-height 0.3s ease,
+    padding 0.3s ease,
+    opacity 0.3s ease;
+}
+
+.detail-header.collapsed {
+  max-height: 0;
+  padding: 0;
+  overflow: hidden;
+  opacity: 0;
+}
+
+.btn-back {
+  background: white;
+  color: #0f172a;
+  border: 1px solid #0f172a;
+  padding: 0.35rem 0.75rem;
+  font-size: 0.85rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-back:hover {
+  background: #f0f2ff;
+}
+
+.detail-title h2 {
+  font-size: 1.5rem;
+  margin-bottom: 0.25rem;
+}
+
+.detail-stats {
+  display: flex;
+  gap: 1rem;
+  font-size: 0.85rem;
+  color: #666;
+}
+
+/* ===== Layout ===== */
+.content-layout {
+  display: flex;
+  height: calc(100vh - 120px);
+  gap: 1rem;
+}
+
+/* ===== Sidebar ===== */
+.sidebar-tabs {
+  display: flex;
+  flex-direction: column;
+  min-width: 150px;
+  padding: 0.5rem;
+  background: #fff;
+  border-radius: 12px;
+  border: 1px solid #e0e0e0;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.05);
+  gap: 0.25rem;
+}
+
+.sidebar-tabs .tab {
+  padding: 0.5rem 0.75rem;
+  font-size: 0.85rem;
+  color: #666;
+  background: transparent;
+  text-align: left;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.sidebar-tabs .tab:hover {
+  background: #f0f2ff;
+  color: #1e3a8a;
+}
+
+.sidebar-tabs .tab.active {
+  background: #1e3a8a;
+  color: #fff;
+  font-weight: 600;
+  box-shadow: 0 2px 8px rgba(30, 58, 138, 0.2);
+}
+
+/* ===== Main Content ===== */
+.tab-content {
+  flex: 1;
+  padding: 0.5rem;
+  background: #f9fafb;
+  border-radius: 12px;
+  overflow-y: auto;
+}
+
+/* ===== Tables ===== */
+.data-preview .table-container,
+.schema-view .schema-table {
+  background: white;
+  border-radius: 12px;
+  padding: 1rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  overflow-x: auto;
+}
+
+.preview-info {
+  font-size: 0.85rem;
+  color: #666;
+  margin-bottom: 0.5rem;
+}
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.85rem;
+}
+
+.data-table th,
+.data-table td {
+  padding: 0.5rem 0.75rem;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.data-table thead {
+  position: sticky;
+  top: 0;
+  background: #f8f9fa;
+  z-index: 10;
+}
+
+.data-table tbody tr:hover {
+  background: #f0f2ff;
+}
+
+.row-number {
+  width: 50px;
+  text-align: center;
+  font-weight: 600;
+  background: #f8f9fa;
+  color: #999;
+  position: sticky;
+  left: 0;
+  z-index: 5;
+}
+
+.column-header {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.column-name {
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.column-type {
+  font-size: 0.7rem;
+  color: #999;
+  text-transform: uppercase;
+}
+
+/* ===== Schema type badges ===== */
+.type-badge {
+  display: inline-block;
+  padding: 0.2rem 0.5rem;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.type-badge.type-varchar {
+  background: #e3f2fd;
+  color: #1976d2;
+}
+.type-badge.type-double {
+  background: #f3e5f5;
+  color: #7b1fa2;
+}
+.type-badge.type-bigint,
+.type-badge.type-integer {
+  background: #fff3e0;
+  color: #f57c00;
+}
+.type-badge.type-date {
+  background: #e8f5e9;
+  color: #388e3c;
+}
+
+.sql-type {
+  color: #999;
+  font-family: "Courier New", monospace;
+  font-size: 0.75rem;
+}
+
+.progress-bar-container {
+  margin: 10px 0;
+  background: #e0e0e0;
+  border-radius: 4px;
+  position: relative;
+  height: 20px;
+}
+
+.progress-bar {
+  background: #4f46e5;
+  height: 100%;
+  border-radius: 4px;
+  transition: width 0.2s;
+}
+
+.progress-bar-container span {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 12px;
+  font-weight: bold;
+  color: white;
+  line-height: 20px;
+}

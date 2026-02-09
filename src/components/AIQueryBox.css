@@ -1,0 +1,289 @@
+.ai-query-box {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 16px rgba(102, 126, 234, 0.3);
+  margin-bottom: 2rem;
+  color: white;
+}
+
+.ai-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.ai-title {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.ai-title h3 {
+  color: white;
+  font-size: 1.3rem;
+  margin: 0;
+}
+
+.ai-status {
+  padding: 0.3rem 0.8rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.ai-status.online {
+  background: #28a745;
+  color: white;
+}
+
+.ai-status.offline {
+  background: #dc3545;
+  color: white;
+}
+
+.btn-check-ollama {
+  background: white;
+  color: #667eea;
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-check-ollama:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.ai-offline {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 8px;
+  padding: 1.5rem;
+}
+
+.offline-message {
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+  color: #ffe066;
+}
+
+.offline-help {
+  background: rgba(0, 0, 0, 0.2);
+  padding: 1rem;
+  border-radius: 6px;
+}
+
+.offline-help strong {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: white;
+}
+
+.offline-help ol {
+  margin-left: 1.5rem;
+  color: white;
+}
+
+.offline-help li {
+  margin: 0.5rem 0;
+}
+
+.offline-help code {
+  background: rgba(0, 0, 0, 0.3);
+  padding: 0.2rem 0.5rem;
+  border-radius: 4px;
+  color: #ffe066;
+  font-family: "Courier New", monospace;
+}
+
+.offline-help a {
+  color: #ffe066;
+  text-decoration: underline;
+}
+
+.suggested-questions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+}
+
+.suggested-questions .label {
+  color: rgba(255, 255, 255, 0.9);
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.btn-suggested-question {
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  padding: 0.5rem 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 6px;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-suggested-question:hover {
+  background: rgba(255, 255, 255, 0.3);
+  border-color: white;
+}
+
+.ai-input-section {
+  display: flex;
+  gap: 1rem;
+  align-items: end;
+}
+
+.ai-input {
+  flex: 1;
+  padding: 1rem;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-radius: 8px;
+  font-size: 1rem;
+  resize: vertical;
+  background: rgba(255, 255, 255, 0.95);
+  color: #333;
+}
+
+.ai-input:focus {
+  outline: none;
+  border-color: white;
+  background: white;
+}
+
+.ai-input:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.btn-ask {
+  background: #28a745;
+  color: white;
+  padding: 1rem 2rem;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  white-space: nowrap;
+}
+
+.btn-ask:hover:not(:disabled) {
+  background: #218838;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
+}
+
+.btn-ask:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.ai-result {
+  margin-top: 1rem;
+  padding: 1rem;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.95);
+  color: #333;
+}
+
+.result-header {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.result-icon {
+  font-size: 1.2rem;
+}
+
+.result-text {
+  flex: 1;
+  font-weight: 600;
+}
+
+.btn-toggle-sql {
+  background: #667eea;
+  color: white;
+  padding: 0.4rem 0.8rem;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-toggle-sql:hover {
+  background: #5568d3;
+}
+
+.generated-sql {
+  margin-top: 1rem;
+  padding: 1rem;
+  background: #f8f9fa;
+  border-radius: 6px;
+  border-left: 4px solid #667eea;
+}
+
+.generated-sql strong {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: #667eea;
+}
+
+.generated-sql pre {
+  font-family: "Courier New", monospace;
+  font-size: 0.9rem;
+  color: #333;
+  margin: 0;
+  white-space: pre-wrap;
+  word-break: break-all;
+}
+
+.result-error .generated-sql {
+  border-left-color: #dc3545;
+}
+
+.result-error .generated-sql strong {
+  color: #dc3545;
+}
+
+.error-message {
+  margin-top: 0.5rem;
+  padding: 0.75rem;
+  background: #f8d7da;
+  border-radius: 6px;
+  color: #721c24;
+  font-family: "Courier New", monospace;
+  font-size: 0.9rem;
+}
+
+.error-list {
+  margin: 0.5rem 0 0 1.5rem;
+  color: #721c24;
+}
+
+.btn-retry {
+  margin-top: 1rem;
+  background: #667eea;
+  color: white;
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.btn-retry:hover {
+  background: #5568d3;
+}
